@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCare+ | Doctor Appointment Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">MediCare<span>+</span></div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#appointment">Appointment</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Your Health, Our Priority</h1>
+      <p>Book appointments with top specialists and trusted doctors instantly.</p>
+      <a href="#appointment" class="btn">Book Appointment</a>
+    </div>
+  </section>
+
+  <!-- Doctors Section -->
+  <section id="doctors" class="doctors">
+    <h2>Our Specialist Doctors</h2>
+    <div class="doctor-container">
+      <div class="doctor-card">
+        <img src="images\Dr.Ananya Singh.jpg" alt="Doctor 1">
+        <h3>Dr. Ananya Singh</h3>
+        <p>Cardiologist</p>
+      </div>
+      <div class="doctor-card">
+        <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464" alt="Doctor 2">
+        <h3>Dr. Rohan Mehta</h3>
+        <p>Dermatologist</p>
+      </div>
+      <div class="doctor-card">
+        <img src="images\Dr.Priya Sharma.jpg" alt="Doctor 3">
+        <h3>Dr. Priya Sharma</h3>
+        <p>Pediatrician</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2>Our Medical Services</h2>
+    <div class="service-container">
+      <div class="service-card">
+        <h3>Cardiology</h3>
+        <p>Advanced heart care and treatment from expert cardiologists.</p>
+      </div>
+      <div class="service-card">
+        <h3>Dermatology</h3>
+        <p>Skin care, diagnosis, and treatments for all conditions.</p>
+      </div>
+      <div class="service-card">
+        <h3>Pediatrics</h3>
+        <p>Child health and wellness from experienced pediatricians.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment Section -->
+  <section id="appointment" class="appointment">
+    <h2>Book an Appointment</h2>
+    <form id="appointmentForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <select id="doctor" required>
+        <option value="">Select Doctor</option>
+        <option value="Dr. Ananya Singh">Dr. Ananya Singh (Cardiologist)</option>
+        <option value="Dr. Rohan Mehta">Dr. Rohan Mehta (Dermatologist)</option>
+        <option value="Dr. Priya Sharma">Dr. Priya Sharma (Pediatrician)</option>
+      </select>
+      <input type="date" id="date" required>
+      <button type="submit" class="btn">Confirm Appointment</button>
+    </form>
+    <p id="confirmation"></p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@medicareplus.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Address: 21 Wellness Street, Pune, India</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MediCare+. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
